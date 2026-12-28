@@ -4,7 +4,7 @@ A neon twin-stick shooter for Android. The robots read the terms & conditions. Y
 
 ![Dropping a black hole on a swarm of robots](docs/media/gameplay.gif)
 
-## [Download the beta (APK)](https://github.com/ShiverMeBritches/CyberShooter/releases/latest)
+## [Download beta 2 (APK, 77 MB)](https://github.com/ShiverMeBritches/CyberShooter/raw/main/CypherShooter-beta2.apk)
 
 [Watch the full gameplay clip (57 seconds)](docs/media/gameplay.mp4)
 
@@ -28,7 +28,7 @@ A neon twin-stick shooter for Android. The robots read the terms & conditions. Y
 
 ## Install
 
-1. On a 64-bit phone with Android 7.1 or later, download the APK from the [latest release](https://github.com/ShiverMeBritches/CyberShooter/releases/latest).
+1. On a 64-bit phone with Android 7.1 or later, download [CypherShooter-beta2.apk](https://github.com/ShiverMeBritches/CyberShooter/raw/main/CypherShooter-beta2.apk).
 2. Open it, and allow installs from your browser if Android asks.
 
 ## Controls
